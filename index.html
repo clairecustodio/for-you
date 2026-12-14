@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Courier+Prime&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scene 1: intro -->
+  <section id="intro" class="scene active">
+    <p id="introText">i hope you read this, even if it's too late.</p>
+    <button id="readBtn">proceed</button>
+  </section>
+
+  <!-- Scene 2: galaxy -->
+  <section id="galaxyScene" class="scene">
+    <canvas id="galaxy"></canvas>
+    <p id="hint">move around ✦</p>
+    <button id="letterBtn">press here</button>
+  </section>
+
+  <!-- Scene 3: letter -->
+  <section id="letterScene" class="scene">
+    <div class="paper">
+      <div id="letter"></div>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
